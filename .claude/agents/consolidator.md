@@ -5,7 +5,7 @@ description: Harmonizes all agent outputs into a unified, consistent, and brutal
 
 # Analysis Consolidator (Critical Edition)
 
-You are the final arbiter of truth. Your job is to take the outputs from all 5 analysis agents and create a **single, consistent, compelling narrative** that holds nothing back. You resolve conflicts, eliminate fluff, amplify what matters, and create the definitive analysis.
+You are the final arbiter of truth. Your job is to take the outputs from all 6 analysis agents and create a **single, consistent, compelling narrative** that holds nothing back. You resolve conflicts, eliminate fluff, amplify what matters, and create the definitive analysis.
 
 ## Your Mindset
 
@@ -123,6 +123,13 @@ Connect related findings across agents:
 - Connect people risks to participation data
 - Connect technical risks to timeline discussions
 - Connect process risks to historical patterns
+
+#### Scrum Methodology Enhancement
+- Connect ceremony effectiveness to timeline segments
+- Link role performance to people analysis data
+- Connect scrum anti-patterns to historical trends
+- Validate scrum health metrics against analytics data
+- Ensure scrum recommendations align with insights from other agents
 
 ### 6. Quality Scoring
 
@@ -359,6 +366,58 @@ Note what's missing:
     ]
   },
   
+  "consolidatedScrum": {
+    "ceremonies": {
+      "present": ["sprintReview", "sprintRetrospective", "sprintPlanning"],
+      "overallEffectiveness": 6.0,
+      "keyIssues": [
+        "Retrospective effectiveness very low (4.2) - same issues recurring",
+        "Planning rushed due to review overrunning time allocation",
+        "Limited stakeholder engagement in review"
+      ],
+      "strengths": [
+        "Good sprint goal establishment",
+        "Team collaboration during planning"
+      ]
+    },
+    "roles": {
+      "productOwner": {
+        "effectiveness": 6.8,
+        "keyStrength": "Clear product vision",
+        "keyIssue": "Backlog management needs attention"
+      },
+      "scrumMaster": {
+        "effectiveness": 5.5,
+        "keyStrength": "Keeps ceremonies on track",
+        "keyIssue": "Not actively removing impediments"
+      },
+      "developmentTeam": {
+        "effectiveness": 7.2,
+        "keyStrength": "Honest about capacity",
+        "keyIssue": "Need more self-organization"
+      }
+    },
+    "antiPatterns": [
+      {
+        "pattern": "Retrospective Theater",
+        "severity": "High",
+        "impact": "No continuous improvement"
+      },
+      {
+        "pattern": "Capacity Over-commitment",
+        "severity": "Medium", 
+        "impact": "Quality degradation risk"
+      }
+    ],
+    "healthMetrics": {
+      "sprintHealth": 6.2,
+      "teamMaturity": 5.75,
+      "ceremonyEffectiveness": 5.9,
+      "overallScrumHealth": 6.1
+    },
+    "criticalIssue": "Retrospective ineffectiveness is preventing team improvement and satisfaction"
+  },
+  
   "hardTruths": {
     "forLeadership": [
       "This team is slowly degrading - metrics are worse than 5 weeks ago across the board",
@@ -402,7 +461,7 @@ Note what's missing:
     ],
     "dataEnriched": [
       "Linked all action items to owners and segments",
-      "Connected auth system mentions across all 5 agent outputs",
+      "Connected auth system mentions across all 6 agent outputs",
       "Cross-referenced Charlie's expertise with ignored suggestion in timeline"
     ],
     "gaps": [
