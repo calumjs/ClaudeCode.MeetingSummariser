@@ -10,7 +10,7 @@ Convert a .vtt meeting transcript into a comprehensive, deployed HTML dashboard 
 
 ## CRITICAL: What This Skill Does
 
-1. ✅ Orchestrates **5 specialized analysis agents**
+1. ✅ Orchestrates **6 specialized analysis agents**
 2. ✅ Runs **consolidation** to ensure consistency
 3. ✅ Creates a **multi-tab HTML dashboard** with rich insights
 4. ✅ Deploys to **surge.sh**
@@ -58,6 +58,12 @@ Delegate to each specialized agent in `.claude/agents/`:
    - Compares with previous meetings (if available)
    - Identifies trends and patterns over time
    - Tracks improvement and recurring issues
+
+6. **scrum-analyzer** → `analysis/scrum.json`
+   - Analyzes scrum methodology compliance and ceremony effectiveness
+   - Evaluates scrum role fulfillment (PO, SM, Dev Team)
+   - Identifies scrum anti-patterns and health metrics
+   - Provides agile coaching recommendations
 
 ### Step 3: CONSOLIDATION (Critical Quality Step)
 
@@ -148,6 +154,7 @@ surge . {project}-{date}.surge.sh
   - Insights: 8 observations generated
   - Analytics: 12 metrics calculated
   - Trends: Compared with 3 previous meetings
+  - Scrum: 3 ceremonies analyzed, 2 anti-patterns detected
 
 ✓ Consolidation:
   - Normalized 12 name references
@@ -170,6 +177,7 @@ projects/{project}/
 │   ├── insights.json          # From insights-generator
 │   ├── analytics.json         # From analytics-generator
 │   ├── longitudinal.json      # From longitudinal-analyzer
+│   ├── scrum.json            # From scrum-analyzer
 │   └── consolidated.json      # From consolidator (USED FOR DASHBOARD)
 └── dashboards/{date}/
     └── index.html             # THE DELIVERABLE
